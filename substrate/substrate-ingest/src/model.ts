@@ -18,6 +18,7 @@ export interface Block {
 export interface Event {
     id: string
     block_id: string
+    block_height: number
     index_in_block: number
     name: QualifiedName
     phase: sub.EventRecordPhase['__kind']
@@ -31,6 +32,7 @@ export interface Event {
 export interface Extrinsic {
     id: string
     block_id: string
+    block_height: number
     index_in_block: number
     version: number
     signature?: sub.ExtrinsicSignature
@@ -48,6 +50,7 @@ export interface Call {
     id: string,
     parent_id?: string
     block_id: string
+    block_height: number
     extrinsic_id: string
     origin?: unknown
     name: string

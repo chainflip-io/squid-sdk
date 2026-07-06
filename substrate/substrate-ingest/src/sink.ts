@@ -94,6 +94,7 @@ export class PostgresSink implements Sink {
     private extrinsicInsert = new Insert<Extrinsic>('extrinsic', {
         id: {cast: 'text'},
         block_id: {cast: 'text'},
+        block_height: {cast: 'bigint'},
         index_in_block: {cast: 'integer'},
         version: {cast: 'integer'},
         signature: {map: toJsonString, cast: 'jsonb'},
@@ -110,6 +111,7 @@ export class PostgresSink implements Sink {
         id: {cast: 'text'},
         parent_id: {cast: 'text'},
         block_id: {cast: 'text'},
+        block_height: {cast: 'bigint'},
         extrinsic_id: {cast: 'text'},
         origin: {map: toJsonString, cast: 'jsonb'},
         name: {cast: 'text'},
@@ -122,6 +124,7 @@ export class PostgresSink implements Sink {
     private eventInsert = new Insert<Event>('event', {
         id: {cast: 'text'},
         block_id: {cast: 'text'},
+        block_height: {cast: 'bigint'},
         index_in_block: {cast: 'int'},
         phase: {cast: 'text'},
         extrinsic_id: {cast: 'text'},

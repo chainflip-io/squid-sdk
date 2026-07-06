@@ -48,6 +48,7 @@ class CallExtractor {
         let call: Call = {
             id,
             block_id: this.extrinsic.block_id,
+            block_height: this.extrinsic.block_height,
             extrinsic_id: this.extrinsic.id,
             success: false,
             origin,
