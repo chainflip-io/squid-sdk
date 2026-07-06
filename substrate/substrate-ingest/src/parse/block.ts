@@ -108,6 +108,7 @@ export class BlockParser {
             return {
                 id: formatId(this.raw.blockHeight, this.raw.blockHash, idx),
                 block_id,
+                block_height: this.raw.blockHeight,
                 phase: rec.phase.__kind,
                 index_in_block: idx,
                 name,
@@ -137,6 +138,7 @@ export class BlockParser {
             return {
                 id,
                 block_id,
+                block_height: this.raw.blockHeight,
                 index_in_block: idx,
                 success: true,
                 version: ex.version,
