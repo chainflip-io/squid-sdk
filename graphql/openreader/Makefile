@@ -7,7 +7,7 @@ test-cockroach:
 
 
 up:
-	@docker compose up -d 2>&1
+	@docker compose --progress plain up -d 2>&1
 
 
 down:
