@@ -1,6 +1,6 @@
 
 CREATE TABLE frontier_ethereum_transaction (
-    call_id varchar(30) primary key references call,
+    call_id varchar(30) primary key,
     contract char(42) not null,
     sighash varchar(10)
 );
